@@ -1,0 +1,5 @@
+{
+  "name": "StrangerLive",
+  "description": "A premium anonymous social communication platform for live group video and text chat with strangers.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
